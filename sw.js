@@ -1,4 +1,4 @@
-const CACHE = 'pepipepu-v70-group-modeling';
+const CACHE = 'pepipepu-v71-modeling-labels';
 const FILES = ['./index.html', './stamp.png?v=60-supplied-stamp'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));
